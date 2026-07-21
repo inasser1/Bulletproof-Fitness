@@ -46,7 +46,7 @@ definitions, or UI around it.
 ## When building/reviewing this feature, check for
 
 - [ ] Retrieval failure path handled (not silently hallucinating)
-- [ ] Disclaimer visible in the assistant UI on every page it appears
+- [ ] Disclaimer visible in the assistant UI on every screen it appears
 - [ ] Medical-advice boundary enforced regardless of source grounding
 - [ ] Tool calls that only read data by default; writes require explicit ask
 - [ ] A few test prompts logged showing correct refusal behavior (useful
